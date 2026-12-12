@@ -1,0 +1,15 @@
+{
+  "name": "study-05-04-state",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node check.mjs"
+  },
+  "devDependencies": {
+    "@reduxjs/toolkit": "2.16.0",
+    "mobx": "6.16.1",
+    "vue": "3.5.47",
+    "vuex": "4.1.0",
+    "zustand": "5.1.0"
+  }
+}

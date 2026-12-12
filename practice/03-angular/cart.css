@@ -1,0 +1,8 @@
+* {box-sizing:border-box}
+body{max-width:44rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 system-ui;color:#18364b}
+article{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;border-bottom:1px solid #ccd5da;padding:1rem 0}
+strong{margin-right:auto}
+button{border:1px solid #137064;border-radius:8px;min-width:2.6rem;font:inherit;color:#137064;background:white;cursor:pointer}
+button:disabled{color:#798d96;border-color:#bccad0;cursor:default}
+button:focus-visible{outline:3px solid orange}
+output{display:block;margin:1rem 0;font-weight:700;color:#006555}

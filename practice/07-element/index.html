@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Element UI 旧项目</title>
+<link rel="stylesheet" href="node_modules/element-ui/lib/theme-chalk/index.css">
+<div id="app">
+  <h1>借阅额度</h1>
+  <el-input-number v-model="qty" :min="0" :max="2"></el-input-number>
+  <el-button type="primary" :disabled="qty===0 || busy" :loading="busy"
+    @click="confirm">申请</el-button>
+  <p role="status">{{message}}</p>
+</div>
+<script src="node_modules/vue/dist/vue.min.js"></script>
+<script src="node_modules/element-ui/lib/index.js"></script>
+<script>
+new Vue({
+  el:'#app',
+  data(){return {qty:1,busy:false,message:'未提交'}},
+  methods:{
+    confirm(){
+      const requested=this.qty;
+      if(this.busy || !Number.isInteger(requested) || requested<1 || requested>2)return;
+      this.busy=true;
+      setTimeout(()=>{this.message='已申请 '+requested+' 本';this.busy=false},350);
+    }
+  }
+});
+</script></html>
