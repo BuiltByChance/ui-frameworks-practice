@@ -77,6 +77,25 @@ for (const n of [0, 1, 2]) {
 
 [数字格式](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)　·　[日期和时区](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat)　·　[复数类别](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/PluralRules)
 
+## 换个情况，自己判断
+
+同一张收据从中文切换成英文，数字仍是 1234.5，货币仍是人民币。除了翻译标题，还要考虑哪件事？
+
+- **A**　只把原数字字符串放到每种语言的最开头
+- **B**　按语言区域格式化金额并明确货币
+- **C**　把人民币金额自动换算成同数值的美元
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 小数位、分组与货币显示规则都要看所选格式。显示语言改变不等于金额或货币单位改变。
+
+**如果你选了 A**　不同语言的词序和数值表示并不相同，需要给消息和格式器保留重排空间。
+
+**如果你选了 C**　汇率与货币选择是另外的业务决定，切换界面语言没有提供兑换依据。
+
+</details>
+
 ---
 
 **继续动手**　[切换语言时保留数量与币种](../practice/05-locales/README.md)　·　[独立完成一道变式](../practice/05-locales/README.md#try-f0310)

@@ -82,6 +82,25 @@ createRoot(document.querySelector('#app')).render(<App />);
 
 [组件怎样接收输入](https://react.dev/learn/passing-props-to-a-component)　·　[事件处理函数](https://react.dev/learn/responding-to-events)
 
+## 换个情况，自己判断
+
+组件库的按钮支持 loading 和 disabled。已经显示加载中，还想保证重复请求只产生一份订单。哪项仍然需要另外设计？
+
+- **A**　提交中的操作流程与服务端防重约定
+- **B**　把按钮文案翻成两种语言就能自动防重
+- **C**　改成更大的按钮并给它加一个图标
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 按钮能表达当前状态并减少误点。多个窗口与网络重试还要靠业务接口识别同一次操作。
+
+**如果你选了 B**　文字资源与订单持久化是不同环节。
+
+**如果你选了 C**　外观变化不提供重复请求的识别依据。
+
+</details>
+
 ---
 
 **继续动手**　[用两套组件库实现同一个防重复提交按钮](../practice/06-components/README.md)　·　[独立完成一道变式](../practice/06-components/README.md#try-f0411)

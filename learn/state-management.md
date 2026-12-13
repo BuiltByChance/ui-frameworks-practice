@@ -109,6 +109,25 @@ change 先计算下一步。以 2 加 1 为例，里面的 min 先从 2 和 3 �
 
 [状态结构如何避免重复](https://react.dev/learn/choosing-the-state-structure)　·　[JavaScript 闭包](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures)
 
+## 换个情况，自己判断
+
+购物车的两行各有 1 件，价钱分别 30 和 15。清空后行都没了，总价仍为 45。哪种改动能减少这类遗漏？
+
+- **A**　增加第三份总价副本交给角标单独保存
+- **B**　保留行数据，每次从当前行计算总价
+- **C**　只在页面第一次显示时计算一次总价
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 在总价完全由行决定时，移除重复保存的一份总价，就少了一处必须同步的状态。
+
+**如果你选了 A**　每多一个独立副本，都要新增一条更新路径，清空时更容易遗漏。
+
+**如果你选了 C**　行数据会继续变化，第一次的计算结果没理由自动跟着变。
+
+</details>
+
 ---
 
 **继续动手**　[同一个订阅测试，四种状态管理方案](../practice/04-state/README.md)　·　[独立完成一道变式](../practice/04-state/README.md#try-f0305)

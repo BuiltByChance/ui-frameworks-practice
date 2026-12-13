@@ -166,6 +166,25 @@ function clearAll() {
 
 [计算属性](https://vuejs.org/guide/essentials/computed.html)　·　[组件输入](https://vuejs.org/guide/components/props.html)　·　[组件事件](https://vuejs.org/guide/components/events.html)　·　[列表和 key](https://vuejs.org/guide/essentials/list.html)
 
+## 换个情况，自己判断
+
+Vue 3 的普通脚本里写 const qty = ref(1)，模板用 {{ qty }}。在函数中希望对应文字变成 2，应怎么更新？
+
+- **A**　qty.value = 2
+- **B**　直接写 qty = 2
+- **C**　只创建一个新的局部变量 const next = 2
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 脚本要给 ref 的 value 写新值。模板在这里能把顶层 ref 自动解开，二者写法有别。
+
+**如果你选了 B**　此例中 qty 是 const 绑定，不能把它改指向另一个值，应该改包装中的内容。
+
+**如果你选了 C**　模板没有使用 next，也没有把新值写入它正在追踪的 qty。
+
+</details>
+
 ---
 
 **继续动手**　[用 Vue 3 单文件组件维护同一份清单](../practice/02-vue/README.md)　·　[独立完成一道变式](../practice/02-vue/README.md#try-f0303)

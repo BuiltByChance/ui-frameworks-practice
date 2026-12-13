@@ -84,6 +84,25 @@ unknown
 
 [变量替换](https://www.i18next.com/translation-function/interpolation)　·　[回退顺序](https://www.i18next.com/principles/fallback)　·　[初始化与 getFixedT](https://www.i18next.com/overview/api)
 
+## 换个情况，自己判断
+
+i18next 的英文资源设置了 books&#95;one 和 books&#95;other。现在有 2 本书，哪种调用让库按数量选择复数句式？
+
+- **A**　把数量 2 单独存在变量里，调用 t("books")
+- **B**　只取 books&#95;other，数量为 1 时手工删掉末尾字母
+- **C**　t("books", { count: 2 })
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 把数字作为约定的 count 传入，库按对应语言的复数规则选消息。改用 1 就能比较两种句式。
+
+**如果你选了 A**　函数没收到本次的数量，不能根据这个局部变量替你进行复数选择。
+
+**如果你选了 B**　不同语言的复数形式和句子结构不同，固定取同一条无法覆盖这些规则。
+
+</details>
+
 ---
 
 **继续动手**　[切换语言时保留数量与币种](../practice/05-locales/README.md)　·　[独立完成一道变式](../practice/05-locales/README.md#try-f0311)

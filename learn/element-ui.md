@@ -86,6 +86,25 @@ link 引入组件样式，包含按钮和加减控件的外观。两个外部脚
 
 [旧版数字输入控件](https://github.com/ElemeFE/element/blob/dev/examples/docs/en-US/input-number.md)　·　[Vue 2 组件事件](https://v2.vuejs.org/v2/guide/components-custom-events.html)　·　[Vue 2 维护说明](https://v2.vuejs.org/eol/)
 
+## 换个情况，自己判断
+
+Vue 2 与 Element UI 表单提交时是 1 本。等回执过程中用户把下一次输入改成 2。怎样确保本次回执仍显示 1？
+
+- **A**　延迟回调里重新读取当前 v-model
+- **B**　给输入框换一个较大的最大值
+- **C**　用提交时保存的数量显示回执
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 先读出这次申请的数量。之后输入控件可以继续变化，延迟回调仍能使用保存的数字或服务确认的值。
+
+**如果你选了 A**　届时控件已经是下一次的 2，取到的时刻错了。
+
+**如果你选了 B**　限制可输入范围无法把两次申请的时间点分开。
+
+</details>
+
 ---
 
 **继续动手**　[在 Vue 2 旧项目中维护 Element UI](../practice/07-element/README.md)　·　[独立完成一道变式](../practice/07-element/README.md#try-f0414)

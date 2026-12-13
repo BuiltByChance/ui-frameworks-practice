@@ -104,6 +104,25 @@ console.log('最后', selectCount(store.getState()));
 
 [createSlice 的选项](https://redux-toolkit.js.org/api/createSlice)　·　[configureStore](https://redux-toolkit.js.org/api/configureStore)　·　[草稿和不可变更新](https://redux-toolkit.js.org/usage/immer-reducers)　·　[store 的订阅行为](https://redux.js.org/api/store)
 
+## 换个情况，自己判断
+
+Redux 初值为 1，动作 add 携带 2，reset 总是回到 1。按 add、reset、add 依次交出，最后是多少？
+
+- **A**　3
+- **B**　1
+- **C**　5
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** reducer 逐次接收前一步的状态。过程是 1 → 3 → 1 → 3，动作顺序能解释结果。
+
+**如果你选了 B**　重置确实回到 1，但后面还有一次加 2 的动作。
+
+**如果你选了 C**　这个结果把两次加法都保留下来，却忽略了中途的重置。
+
+</details>
+
 ---
 
 **继续动手**　[同一个订阅测试，四种状态管理方案](../practice/04-state/README.md)　·　[独立完成一道变式](../practice/04-state/README.md#try-f0306)

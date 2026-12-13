@@ -83,6 +83,25 @@ ConfigProvider 把主题传给里面的组件。theme 收到的对象中，token
 
 [Ant Design 按钮](https://ant.design/components/button/)　·　[数字输入框](https://ant.design/components/input-number/)　·　[主题配置](https://ant.design/docs/react/customize-theme/)
 
+## 换个情况，自己判断
+
+Ant Design 的 Form 配置了必填规则。希望只在校验成功时拿到整份合法输入继续提交，优先接在哪里？
+
+- **A**　仅在显示红色错误文字时调用接口
+- **B**　仅在按钮 onClick 中无条件发请求
+- **C**　Form 的 onFinish
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 正常走表单提交流程，校验成功才会把这份字段值交给 onFinish。服务端仍要独立校验。
+
+**如果你选了 A**　显示错误通常意味着表单尚需修正，不符合成功后再处理的要求。
+
+**如果你选了 B**　按钮被按下不等于表单已通过校验，还可能漏掉键盘触发的提交。
+
+</details>
+
 ---
 
 **继续动手**　[用两套组件库实现同一个防重复提交按钮](../practice/06-components/README.md)　·　[独立完成一道变式](../practice/06-components/README.md#try-f0412)

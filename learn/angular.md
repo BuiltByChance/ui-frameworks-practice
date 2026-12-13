@@ -165,6 +165,25 @@ reduce 从最后那个 0 开始累加。成人票贡献 1 × 30，sum 到 30。�
 
 [组件的组成](https://angular.dev/guide/components)　·　[绑定动态值](https://angular.dev/guide/templates/binding)　·　[循环和跟踪](https://angular.dev/guide/templates/control-flow)　·　[启动独立应用](https://angular.dev/api/platform-browser/bootstrapApplication)
 
+## 换个情况，自己判断
+
+Angular 组件把 qty 声明为 signal(1)。模板用 &#91;disabled&#93;="qty() &gt;= 2"。调用 qty.update(n =&gt; n + 1) 后怎样判断？
+
+- **A**　按钮永远禁用，因为属性右侧只是一段文字
+- **B**　数量仍为 1，因为没有调用 document.querySelector
+- **C**　qty() 读到 2，2 &gt;= 2 成立，按钮被禁用
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** update 根据旧值写入新值。模板读取当前信号，用比较得到的布尔值控制 disabled 属性。
+
+**如果你选了 A**　方括号让 Angular 对属性表达式求值。这里的引号界定表达式，并不把整段当成固定文字。
+
+**如果你选了 B**　模板建立了数据到元素属性的关系，更新信号后无需手工寻找这个按钮。
+
+</details>
+
 ---
 
 **继续动手**　[用 Angular 的信号与模板控制流重建购物车](../practice/03-angular/README.md)　·　[独立完成一道变式](../practice/03-angular/README.md#try-f0304)

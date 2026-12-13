@@ -82,6 +82,25 @@ createTheme 用配置对象创建主题。palette 是颜色组，primary 是主�
 
 [输入框与错误提示](https://mui.com/material-ui/react-text-field/)　·　[按钮与变体](https://mui.com/material-ui/react-button/)　·　[主题色板](https://mui.com/material-ui/customization/palette/)
 
+## 换个情况，自己判断
+
+MUI 输入框允许编辑数量，合法值只有 1、2。用户暂时删空准备重输，希望显示提示，且不能提交。怎样保存输入最容易区分“没填”和数量零？
+
+- **A**　每次 onChange 都把空字符串替成数字 1
+- **B**　只把组件主题里的主色改成红色
+- **C**　先保留原始字符串，判断非空后再转换和校验
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 空白本身是一种编辑状态。直接用 Number("") 会得到 0，提前丢失这个区别。
+
+**如果你选了 A**　用户本意是暂时删掉，这会在还没选择时替他做出数量决定。
+
+**如果你选了 B**　颜色可以提示，不能完成非空判断和提交条件检查。
+
+</details>
+
 ---
 
 **继续动手**　[用两套组件库实现同一个防重复提交按钮](../practice/06-components/README.md)　·　[独立完成一道变式](../practice/06-components/README.md#try-f0413)

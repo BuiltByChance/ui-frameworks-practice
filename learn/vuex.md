@@ -89,6 +89,25 @@ async 表示函数的调用结果用 Promise 表示。await 会在这段异步�
 
 [同步修改](https://vuex.vuejs.org/guide/mutations.html)　·　[异步 action](https://vuex.vuejs.org/guide/actions.html)　·　[派生读取](https://vuex.vuejs.org/guide/getters.html)
 
+## 换个情况，自己判断
+
+Vuex 里要先等服务器给出报价，再同步写入新价格。哪条调用关系便于把等待和状态修改分清？
+
+- **A**　通过 action 等报价返回，再 commit 变更
+- **B**　把请求放到每次读取的 getter 里顺便改总价
+- **C**　直接在 mutation 内等网络完成才改变状态
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** action 可协调异步工作，mutation 负责可追踪的同步状态变更。
+
+**如果你选了 B**　getter 用于从已有状态导出值。读取时发请求并改写状态会引入意料之外的副作用。
+
+**如果你选了 C**　mutation 要同步，异步更新放在它里面会破坏一次提交前后状态的对应关系。
+
+</details>
+
 ---
 
 **继续动手**　[同一个订阅测试，四种状态管理方案](../practice/04-state/README.md)　·　[独立完成一道变式](../practice/04-state/README.md#try-f0308)

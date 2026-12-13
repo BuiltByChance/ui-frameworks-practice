@@ -89,6 +89,25 @@ ticket.setState(s => ({ row: { ...s.row, count: 2 } }));
 
 [独立 store 的 API](https://zustand.docs.pmnd.rs/reference/apis/create-store)　·　[不可变更新与合并](https://zustand.docs.pmnd.rs/learn/guides/immutable-state-and-merging)
 
+## 换个情况，自己判断
+
+Zustand 初值为 { cart: { adult: 1, child: 2 }, theme: "light" }。用默认合并执行 set({ cart: { adult: 3 } })，之后怎样？
+
+- **A**　theme 一定和 child 一起消失
+- **B**　theme 仍在，cart.child 不再存在
+- **C**　theme 和 child 都自动按原值保留
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 默认只浅合并最外一层。整个 cart 被新的对象替换，想保留 child 要在内部也复制已有字段。
+
+**如果你选了 A**　没有指定整个状态替换。外层未提供的 theme 仍会保留。
+
+**如果你选了 C**　这把浅合并当成了递归合并，嵌套对象的旧字段不会逐个自动补回。
+
+</details>
+
 ---
 
 **继续动手**　[同一个订阅测试，四种状态管理方案](../practice/04-state/README.md)　·　[独立完成一道变式](../practice/04-state/README.md#try-f0309)

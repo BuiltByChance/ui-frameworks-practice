@@ -259,6 +259,25 @@ createRoot(document.querySelector('#app')).render(<Order />);
 
 深入阅读 [第一个组件](https://react.dev/learn/your-first-component)、[状态如何留在组件里](https://react.dev/learn/state-a-components-memory)、[状态快照](https://react.dev/learn/state-as-a-snapshot)、[更新队列](https://react.dev/learn/queueing-a-series-of-state-updates)、[共享状态](https://react.dev/learn/sharing-state-between-components) 和 [什么时候不需要 Effect](https://react.dev/learn/you-might-not-need-an-effect)。
 
+## 换个情况，自己判断
+
+当前 n 是 1。按钮的一次点击中连续执行两句 setN(n + 1)，不设上限。处理完队列后，新画面里的 n 是几？
+
+- **A**　3
+- **B**　1
+- **C**　2
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 两次表达式都读同一次渲染中的 1，交给 React 的都是替换为 2。想连续加两次，可连续传两个基于前值的更新函数。
+
+**如果你选了 A**　把第一次 setN 想成原地改写了当前 n。它只是提交请求，下面那行仍然看见旧快照。
+
+**如果你选了 B**　事件处理函数里 n 当下保持 1，下一次渲染会接到排队后的新值。
+
+</details>
+
 ---
 
 **继续动手**　[用 React 写出可重置、有库存上限的购物车](../practice/01-react/README.md)　·　[独立完成一道变式](../practice/01-react/README.md#try-f0302)

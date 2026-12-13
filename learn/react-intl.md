@@ -84,6 +84,25 @@ createRoot(document.querySelector('#app')).render(<App />);
 
 [ICU 消息的参数与复数分支](https://formatjs.github.io/docs/core-concepts/icu-syntax/)
 
+## 换个情况，自己判断
+
+React 页面切换 react-intl 的 locale 和 messages，希望计数仍保留。哪种设计最容易保持当前购买数量？
+
+- **A**　每次切换都用新的 key 重新创建保存数量的组件
+- **B**　让同一位置的组件继续使用同一份数量状态
+- **C**　把“已买两本”作为唯一存储再从译文中提取数量
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 存储数字，把翻译和格式化当成显示步骤。切换语言只改变如何呈现数字。
+
+**如果你选了 A**　主动改变组件身份通常会重置其局部状态，导致数量回到初值。
+
+**如果你选了 C**　语言一变，文字顺序和写法也可能改变。直接保存数量更适合计算。
+
+</details>
+
 ---
 
 **继续动手**　[切换语言时保留数量与币种](../practice/05-locales/README.md)　·　[独立完成一道变式](../practice/05-locales/README.md#try-f0312)

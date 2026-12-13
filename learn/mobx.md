@@ -93,6 +93,25 @@ console.log('终点', t.amount);
 
 [自动推断可观察属性](https://mobx.js.org/observable-state.html)　·　[动作如何合并一组更新](https://mobx.js.org/actions.html)　·　[reaction 与取消观察](https://mobx.js.org/reactions.html)
 
+## 换个情况，自己判断
+
+MobX 的 autorun 同步读取 cart.total，total 的计算读取可观察的 qty 与 price。现在只改了它从没读取的备注，且没有其他影响。会因这项修改重新运行吗？
+
+- **A**　会，因为读取 total 就等于读取对象的全部字段
+- **B**　不会，备注不在所追踪的依赖里
+- **C**　会，只要同一对象有任何字段被改
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 自动追踪看的是同步执行读取了哪些可观察数据。只改无关备注不会使这条计算失效。
+
+**如果你选了 A**　计算只读取了数量和价格，备注不参与总额。
+
+**如果你选了 C**　把对象整体当成了一个订阅目标，本题追踪的是实际读取的属性和计算。
+
+</details>
+
 ---
 
 **继续动手**　[同一个订阅测试，四种状态管理方案](../practice/04-state/README.md)　·　[独立完成一道变式](../practice/04-state/README.md#try-f0307)

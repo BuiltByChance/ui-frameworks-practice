@@ -91,6 +91,25 @@
 
 [React 如何把组件显示到屏幕上](https://react.dev/learn/render-and-commit)　·　[Vue 的响应式基础](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)　·　[Angular 的模板绑定](https://angular.dev/guide/templates/binding)
 
+## 换个情况，自己判断
+
+同一个“借一本”按钮有两种实现。甲在点击函数里逐个改数量、金额和提示文字，乙只更新数量，描述界面怎样由数量算出。乙把哪件事交给了界面框架？
+
+- **A**　自动把本次操作持久保存到所有设备
+- **B**　根据新状态更新需要变动的界面
+- **C**　替书店决定售价与每天限购数量
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 写明数据和界面的关系后，框架可以协调何时重新计算和提交变化。票价和限购规则仍由应用决定。
+
+**如果你选了 A**　当前界面更新了，仍要另外安排存储和跨设备同步。
+
+**如果你选了 C**　框架不知道业务规则，必须由开发者提供计算方法和输入。
+
+</details>
+
 ---
 
 **继续动手**　[用 React 写出可重置、有库存上限的购物车](../practice/01-react/README.md)　·　[独立完成一道变式](../practice/01-react/README.md#try-f0301)
