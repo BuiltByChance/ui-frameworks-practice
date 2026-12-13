@@ -6,6 +6,17 @@
 
 **实测**　Angular 20、TypeScript 5.9、Vite 7，运行时模板编译与 Chrome 行为检查
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [cart.css](cart.css)
+- [index.html](index.html)
+- [main.ts](main.ts)
+- [package.json](package.json)
+- [tsconfig.json](tsconfig.json)
+
+</details>
+
 <a id="learn-f0304"></a>
 
 <details>
@@ -13,7 +24,7 @@
 
 **Angular**　Angular 将界面组织为组件。信号用函数调用读取当前值，`computed` 会追踪计算过程中实际读取的信号，按需计算派生值。
 
-[angular.dev](https://angular.dev/guide/signals)
+[angular.dev](https://angular.dev/guide/signals)　·　[独立练习](#try-f0304)
 
 </details>
 
@@ -78,7 +89,7 @@ bootstrapApplication(Cart,{providers:[provideZonelessChangeDetection()]}).catch(
 
 ## 改写题
 
-加一个「只看已选」复选框，不改变 rows。两行数量都为零时，勾选后应进入 @empty；取消勾选要恢复两行。
+加一个「只看已选」复选框，不改变 rows。两行数量都为零时，勾选后应进入 @empty。取消勾选要恢复两行。
 
 <details>
 <summary>参考做法</summary>
@@ -88,6 +99,25 @@ bootstrapApplication(Cart,{providers:[provideZonelessChangeDetection()]}).catch(
 </details>
 
 [独立应用启动](https://angular.dev/api/platform-browser/bootstrapApplication) · [Signals](https://angular.dev/guide/signals) · [模板控制流](https://angular.dev/guide/templates/control-flow) · [无 Zone 配置](https://angular.dev/api/core/provideZonelessChangeDetection)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0304"></a>
+
+### Angular
+
+在 Angular 中增加只显示已选商品的切换状态。隐藏未选行后，总价还能正确变化吗？
+
+<details>
+<summary>核对做法与结果</summary>
+
+用 signal 保存开关，computed 从 rows() 和开关推导显示列表，@for 按稳定编号跟踪。总价始终来自完整 rows()。取消最后一件后列表变空，关闭过滤能重新看到它。
+
+[回看讲解](#learn-f0304)
+
+</details>
 
 ---
 

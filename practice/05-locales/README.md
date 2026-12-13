@@ -6,6 +6,15 @@
 
 **实测**　i18next 25、React Intl 7，检查中文和英文在 0、1、2 三种数量下的输出
 
+<details>
+<summary>本章文件 · 3 份</summary>
+
+- [index.html](index.html)
+- [main.jsx](main.jsx)
+- [package.json](package.json)
+
+</details>
+
 ## 先分离数值、币种、语言和地区
 
 <a id="learn-f0310"></a>
@@ -15,7 +24,7 @@
 
 **前端国际化（i18n）**　国际化把界面语言、地区习惯和业务数据分开。除了翻译文本，日期、货币、数字分组及复数形式也要根据区域处理。
 
-[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)　·　[独立练习](#try-f0310)
 
 </details>
 
@@ -71,7 +80,7 @@ init();
 
 **i18next**　i18next 用翻译键查找语言资源，并依据语言规则选择复数分支。传入的数量参数需要命名为 `count`。
 
-[i18next.com](https://www.i18next.com/translation-function/plurals)
+[i18next.com](https://www.i18next.com/translation-function/plurals)　·　[独立练习](#try-f0311)
 
 </details>
 
@@ -86,7 +95,7 @@ await init 后资源才可以使用。`getFixedT(lang)` 创建绑定到当前语
 
 **react-intl（React Intl）**　React Intl 属于 FormatJS，借助 `IntlProvider` 传递语言环境和消息表，组件再根据消息标识和变量格式化内容。
 
-[formatjs.github.io](https://formatjs.github.io/docs/react-intl/components/)
+[formatjs.github.io](https://formatjs.github.io/docs/react-intl/components/)　·　[独立练习](#try-f0312)
 
 </details>
 
@@ -104,6 +113,55 @@ IntlProvider 让子组件共享 locale 和 messages。FormattedMessage 根据标
 </details>
 
 [i18next 复数](https://www.i18next.com/translation-function/plurals) · [React Intl 组件](https://formatjs.github.io/docs/react-intl/components/)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0310"></a>
+
+### 前端国际化（i18n）
+
+在已选两本时切换中文与英文，说明数量、金额、币种和符号哪些该变。
+
+<details>
+<summary>核对做法与结果</summary>
+
+数量始终是 2，总额是 2500 分人民币。语言、数字分组、货币符号展示可变，不能把换语言当作汇率转换。再试 0 和 1，避免只翻译名词。
+
+[回看讲解](#learn-f0310)
+
+</details>
+
+<a id="try-f0311"></a>
+
+### i18next
+
+给 i18next 的中英文资源加入空订单专用句子，覆盖 0、1、2 三种数量。
+
+<details>
+<summary>核对做法与结果</summary>
+
+为零分支提供 book_zero，英文保留 book_one 和 book_other。调用 t 时传数值型 count。每次切换语言使用对应翻译函数，检查不会泄漏资源键或回落到错误语言。
+
+[回看讲解](#learn-f0311)
+
+</details>
+
+<a id="try-f0312"></a>
+
+### react-intl（React Intl）
+
+为 react-intl 的消息加入精确零值分支，数值仍由状态传入。
+
+<details>
+<summary>核对做法与结果</summary>
+
+在 ICU plural 中写 =0、one 和 other 分支，中文至少保留 other。FormattedMessage 传 values，FormattedNumber 单独格式化人民币。检查 n=0 时显示空提示且金额为零。
+
+[回看讲解](#learn-f0312)
+
+</details>
 
 ---
 

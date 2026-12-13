@@ -6,6 +6,19 @@
 
 **实测**　Vue 3.5、Vite 7，Chrome 检查数量边界、计算属性和重置
 
+<details>
+<summary>本章文件 · 7 份</summary>
+
+- [cart.css](cart.css)
+- [Cart.vue](Cart.vue)
+- [index.html](index.html)
+- [Line.vue](Line.vue)
+- [main.js](main.js)
+- [package.json](package.json)
+- [vite.config.js](vite.config.js)
+
+</details>
+
 <a id="learn-f0303"></a>
 
 <details>
@@ -13,7 +26,7 @@
 
 **Vue.js（Vue）**　Vue 用响应式数据配合模板描述视图。组件渲染时会追踪读取的响应式值，值变化后框架安排更新相关视图。
 
-[vuejs.org](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)
+[vuejs.org](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)　·　[独立练习](#try-f0303)
 
 </details>
 
@@ -76,7 +89,7 @@ function reset(){ rows.value=initial(); }
 </template>
 ```
 
-`ref(initial())` 在脚本中通过 .value 读写。模板顶层引用能自动解包，所以模板中是 rows 而不是 rows.value。默认的深层响应性会追踪这里访问的数组项属性，父组件在 change 里修改 row.qty 后，computed 依赖失效，再次读取会重新计算。不要在计算属性里发请求或继续写状态。
+`ref(initial())` 在脚本中通过 .value 读写。模板顶层引用能自动解包，所以模板中直接读取 rows 即可。默认的深层响应性会追踪这里访问的数组项属性，父组件在 change 里修改 row.qty 后，computed 依赖失效，再次读取会重新计算。不要在计算属性里发请求或继续写状态。
 
 初始是 12.00 元，手册加到 2 本得到 24.00 元，练习册加三本达到 39.00 元。手册减两本剩 15.00 元。重置必须回到 12.00 元。`initial()` 每次创建新的数组和对象，避免重置取回已经被改过的初始对象。
 
@@ -94,6 +107,25 @@ function reset(){ rows.value=initial(); }
 </details>
 
 [响应式基础](https://vuejs.org/guide/essentials/reactivity-fundamentals.html) · [Props](https://vuejs.org/guide/components/props.html) · [组件事件](https://vuejs.org/guide/components/events.html) · [计算属性](https://vuejs.org/guide/essentials/computed.html)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0303"></a>
+
+### Vue.js（Vue）
+
+Vue 子组件增加一个清空本行的按钮。它不应直接给传入的 item.qty 赋值。
+
+<details>
+<summary>核对做法与结果</summary>
+
+通过 emit 把编号和数量变化交给父组件，父级更新 ref。用 computed 重新推导总价，并用 :disabled 绑定布尔值。只清空目标行，重置后两行都恢复初值。
+
+[回看讲解](#learn-f0303)
+
+</details>
 
 ---
 

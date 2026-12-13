@@ -6,6 +6,16 @@
 
 **实测**　React 19、Vite 7、Chrome。构建后通过数量上限、下限、合计与重置测试
 
+<details>
+<summary>本章文件 · 4 份</summary>
+
+- [cart.css](cart.css)
+- [index.html](index.html)
+- [main.jsx](main.jsx)
+- [package.json](package.json)
+
+</details>
+
 ## 用可以复用的验收用例定义组件边界
 
 <a id="learn-f0301"></a><a id="learn-f0302"></a>
@@ -15,11 +25,11 @@
 
 **前端框架与库（UI Frameworks & Libraries）**　组件把界面拆成可组合的单元。库可聚焦视图更新，框架还可能为依赖注入、表单与路由等问题提供统一约定。
 
-[MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction)
+[MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction)　·　[独立练习](#try-f0301)
 
 **React**　React 用组件根据输入和状态计算界面。状态更新可以触发重新渲染，提交阶段才把必要的差异反映到 DOM。
 
-[react.dev](https://react.dev/learn/render-and-commit)
+[react.dev](https://react.dev/learn/render-and-commit)　·　[独立练习](#try-f0302)
 
 </details>
 
@@ -93,11 +103,45 @@ createRoot(document.querySelector('#app')).render(<Cart/>);
 <details>
 <summary>参考思路</summary>
 
-在 Cart 内加入 `<button onClick={() => change('b',2)}>练习册加两本</button>`。原有 clamp 已限制值。若用两次 `change('b',1)`，两个函数式更新会依次取得上一项计算结果；若两次都用同一个渲染快照计算并覆盖，则两次会提出相同的新值。还可加 `disabled` 以明确反映售罄状态。真实扣库存仍交给服务端的原子写入。
+在 Cart 内加入 `<button onClick={() => change('b',2)}>练习册加两本</button>`。原有 clamp 已限制值。若用两次 `change('b',1)`，两个函数式更新会依次取得上一项计算结果。若两次都用同一个渲染快照计算并覆盖，则两次会提出相同的新值。还可加 `disabled` 以明确反映售罄状态。真实扣库存仍交给服务端的原子写入。
 
 </details>
 
 [React 思考方式](https://react.dev/learn/thinking-in-react) · [共享状态](https://react.dev/learn/sharing-state-between-components) · [更新数组](https://react.dev/learn/updating-arrays-in-state)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0301"></a>
+
+### 前端框架与库（UI Frameworks & Libraries）
+
+用购物车说明哪些行为由自己写、哪些由框架协调。用同一组点击验收两个实现。
+
+<details>
+<summary>核对做法与结果</summary>
+
+把库存约束、金额规则和重置初值写成与框架无关的用例。框架负责把状态映射到 UI 并安排更新。初始 12 元，增加一本练习册变 17 元，重置回 12 元。
+
+[回看讲解](#learn-f0301)
+
+</details>
+
+<a id="try-f0302"></a>
+
+### React
+
+React 中给练习册增加一个「加两本」按钮。一次点击连续调用两次 change，再连续点到库存上限。
+
+<details>
+<summary>核对做法与结果</summary>
+
+用 `setRows(prev => prev.map(...))` 让后一更新读取前一结果，只复制受影响的行。第一次变 2 本，第二次限在 3 本。总价由 rows 求出，重置后初值未被污染。
+
+[回看讲解](#learn-f0302)
+
+</details>
 
 ---
 

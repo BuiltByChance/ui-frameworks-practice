@@ -2,9 +2,19 @@
 
 给图书购物车定下同一份验收条件。上限不能突破、金额不能滞后、重置必须还原、切换语言不能改变数据。先选一门框架完整实现，再对照另外两个版本，最后抽出共享状态并接入组件库。
 
-**准备**　Node.js 24、npm 和桌面浏览器。前 3 章、5 和 6 章在各自目录执行安装和开发命令。第 4 章无需浏览器；第 7 章是单独隔离的 Vue 2 历史项目。不要把全部依赖放在同一个目录安装。
+**准备**　Node.js 24、npm 和桌面浏览器。前 3 章、5 和 6 章在各自目录执行安装和开发命令。第 4 章无需浏览器。第 7 章是单独隔离的 Vue 2 历史项目。不要把全部依赖放在同一个目录安装。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/ui-frameworks-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[系列目录](https://github.com/BuiltByChance/web-protocols-review)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/ui-frameworks-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/ui-frameworks-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+
+**7 章 · 16 个条目 · 16 道分项练习与对应解法 · 1 项综合验收**
+
+## 第一次动手
+
+从仓库下载 ZIP 并解压。准备 Node.js 24 与 npm，进入 [practice/04-state](practice/04-state/README.md)。
+
+`npm install --ignore-scripts`，再执行 `npm test`
+
+**通过条件**　四份实现都给出 0 → 1 → 2 → 1，退订后不再记录。
 
 ## 用不同框架实现同一组购物车交互并验证状态变化
 
@@ -42,3 +52,11 @@
 ## 怎样核对
 
 每章开头注明实际验证的环境和边界。章内可展开概念回顾和原始资料。示例使用练习数据，真实系统还需根据版本、权限、容量与部署环境核对。
+
+**离线复习**　解压后打开 `workshop.html`，可按关键词找讲解、复制代码、做题并在本机记录进度。首次装依赖和查阅外部资料可能需要网络。
+
+## 接着练
+
+[06　样式、动效与数据可视化](https://github.com/BuiltByChance/css-dataviz-practice)　·　[07　页面渲染、发布与跨端开发](https://github.com/BuiltByChance/rendering-platforms-practice)
+
+[跨专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)　·　[双窗口综合项目](https://github.com/BuiltByChance/web-protocols-review/blob/main/practice/project/README.md)
