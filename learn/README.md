@@ -1,8 +1,16 @@
 # 前端框架、状态与多语言 · 从头学
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
 
 从一张 30 元的票开始。先让普通按钮能计数，再看各框架如何保存这份数量并更新合计。
+
+## 先完成一件小事　用一份数量更新三处显示
+
+[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md) → [函数、参数、返回值、箭头与回调](basics/functions.md) → [对象、数组、循环、解构、map 与展开](basics/js-data.md) → [标签、样式、DOM 和点击事件](basics/page.md) → [Node.js、npm、模块和 import](basics/modules.md) → [JSX 花括号、组件属性和点击函数](basics/jsx.md) → [React](react.md)
+
+票价和限购数量各改一次，让数量、总价、按钮状态始终一致。
+
+## 逐篇学习
 
 第一次读代码，先按 [基础课目录](basics/README.md) 选择要补的写法。每篇开头给出本篇会用到的基础。遇到长程序先跟一组明确输入，看执行到哪一行时结果发生变化。
 
@@ -27,4 +35,4 @@
 
 ---
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)

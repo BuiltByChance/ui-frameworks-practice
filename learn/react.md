@@ -2,7 +2,9 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-react/README.md)　·　[独立练习](../practice/01-react/README.md#try-f0302)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[JSX 花括号、组件属性和点击函数](basics/jsx.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[JSX 花括号、组件属性和点击函数](basics/jsx.md)
+
+[先猜结果，再一步步核对](walk.md#walk-render)
 
 **需要时回看**　[HTML](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/html.md)　·　[JavaScript](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/javascript.md)　·　[DOM](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/dom.md)
 

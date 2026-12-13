@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/03-angular/README.md)　·　[独立练习](../practice/03-angular/README.md#try-f0304)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[TypeScript 类型、联合、泛型与可选值](basics/types.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Node.js、npm、模块和 import](basics/modules.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[TypeScript 类型、联合、泛型与可选值](basics/types.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Node.js、npm、模块和 import](basics/modules.md)
 
 **需要时回看**　[前端框架与库](ui-frameworks.md)　·　[TypeScript](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/typescript.md)
 
