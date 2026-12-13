@@ -2,7 +2,11 @@
 
 [专题首页](../README.md)　·　[配套实作](../practice/01-react/README.md)　·　[独立练习](../practice/01-react/README.md#try-f0302)
 
-**需要时回看**　[HTML](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/01-shelf/README.md#learn-w0103)　·　[JavaScript](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/01-shelf/README.md#learn-w0105)　·　[DOM](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/01-shelf/README.md#learn-w0106)
+**第一次碰到这些代码**　[从保存第一个网页开始](basics/README.md)　·　[读懂箭头和回调](basics/functions.md)　·　[读懂数组和花括号](basics/js-data.md)　·　[先试 npm 和 import](basics/modules.md)　·　[专门拆开 JSX](basics/jsx.md)
+
+**需要时回看**　[HTML](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/html.md)　·　[JavaScript](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/javascript.md)　·　[DOM](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/dom.md)
+
+假设你在做订票页面。第一次写程序，可以先把下面的表当成一道算术题来读。看到英文名字时，先用中文给它标注意思。n 是数量，price 是单价，limit 是上限。先从发生一次点击开始。
 
 一张订票页上，用户能看到三个地方的数字或提示。
 
@@ -54,6 +58,8 @@
 document.querySelector('#money').textContent = '合计 ' + (30 * n) + ' 元';
 ```
 
+这里的 `*` 做乘法，圆括号让我们先算出 30 乘数量。两个加号把前面的「合计 」、数字和最后的「 元」拼成一句话。`#money` 中的井号是按 id 找元素的写法。`textContent` 就是这块元素里的文字。保存文件并刷新，第一次点击应从 30 元变成 60 元。
+
 这就能工作。如果又加一个「减一张」、一个「重置」、一个从服务器恢复选择的入口，就得确保它们都更新同样的地方。一个自然的改法是把「按照 n 更新所有显示」单独写成一个函数，每次改完 n 都调用。React 沿着这个思路多做两件事。它帮我们保管每个组件实例的记忆，也负责协调何时重新计算和修改哪些页面节点。
 
 ## 先写静态画面，看懂 JSX
@@ -78,6 +84,8 @@ function Ticket({ price }) {
 const host = document.querySelector('#app');
 createRoot(host).render(<Ticket price={30} />);
 ```
+
+先拆开两条 import。import 表示从别的模块引入功能。`'react'` 是安装在这个项目里的包名，`React` 是在当前文件中使用的名字。`{ createRoot }` 这对花括号表示按名字导入该功能，`'react-dom/client'` 是它来自的入口。第一行与第二行的花括号和 JSX 中算金额时的花括号各有自己的语法位置。
 
 先从最后两行往回读。
 
@@ -225,6 +233,8 @@ function Order() {
 
 createRoot(document.querySelector('#app')).render(<Order />);
 ```
+
+先读三个还没见过的符号。`!canAdd` 把真假翻转，如果不允许加，disabled 就为真。`next < 0 || nextUsed > 3` 中两条竖线表示「或者」，只要任一条件为真，就直接返回旧选择。`delta` 是这次要改变的量，点加传 1，点减传负数 −1。
 
 只追儿童加号。Row 把 1 交给 `onStep`。第二行接到的函数把 1 和字符串 `'child'` 一起交给 change。`old[kind]` 于是读取 `old.child`。`{ ...old, [kind]: next }` 先把已有字段复制到新对象，再把 child 替成新数量。原对象仍表示上一次的选择。下一次 Order 执行时，两行和总价一起读到新选择。
 
