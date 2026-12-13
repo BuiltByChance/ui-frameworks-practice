@@ -4,9 +4,9 @@
 
 **准备**　Node.js 24、npm 和桌面浏览器。前 3 章、5 和 6 章在各自目录执行安装和开发命令。第 4 章无需浏览器。第 7 章是单独隔离的 Vue 2 历史项目。不要把全部依赖放在同一个目录安装。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/ui-frameworks-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/ui-frameworks-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/ui-frameworks-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/ui-frameworks-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
-**7 章 · 16 个条目 · 16 道分项练习与对应解法 · 1 项综合验收**
+**7 章 · 16 个条目 · 16 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
 
 ## 第一次动手
 
@@ -15,6 +15,12 @@
 `npm install --ignore-scripts`，再执行 `npm test`
 
 **通过条件**　四份实现都给出 0 → 1 → 2 → 1，退订后不再记录。
+
+## 改错挑战
+
+**[减掉一本以后，包邮提示还停留在上次](practice/challenge/README.md)**　把库存、数量和金额的关系写成无副作用的状态转换，接回任一框架的购物车。
+
+在 `practice/challenge` 中先运行检查，观察失败再改代码。初始版本故意保留问题。Node.js 24。已验证初始实现触发失败，参考实现通过同一套 4 项检查。
 
 ## 用不同框架实现同一组购物车交互并验证状态变化
 
