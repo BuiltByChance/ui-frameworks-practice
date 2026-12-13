@@ -1,6 +1,6 @@
 # 03　用 Angular 的信号与模板控制流重建购物车
 
-[← 上一章](../02-vue/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-state/README.md)
+[← 上一章](../02-vue/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-state/README.md)
 
 **验收目标**　独立注册根组件，使用 signal、computed、属性绑定和事件绑定，能解释一次按钮点击为何改变合计。
 
@@ -18,6 +18,8 @@
 </details>
 
 <a id="learn-f0304"></a>
+
+**先读懂这一步**　[Angular](../../learn/angular.md)
 
 <details>
 <summary>先修回顾与原始资料 · Angular</summary>
@@ -121,4 +123,4 @@ bootstrapApplication(Cart,{providers:[provideZonelessChangeDetection()]}).catch(
 
 ---
 
-[← 上一章](../02-vue/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-state/README.md)
+[← 上一章](../02-vue/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-state/README.md)

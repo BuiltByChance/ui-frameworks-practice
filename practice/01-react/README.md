@@ -1,10 +1,6 @@
 # 01　用 React 写出可重置、有库存上限的购物车
 
-从未写过代码，先走 [这 8 节基础课](../../learn/basics/README.md)。从保存文件、打开终端，到看懂变量、函数、数组、HTML、npm 和 JSX。
-
-第一次接触 React，从 [这篇入门讲解](../../learn/react.md) 开始。React 怎样把一次点击变成下一张画面？先用普通变量复现问题，再一步步写出可操作的订票页。
-
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-vue/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-vue/README.md)
 
 **验收目标**　能拆出一行商品组件，让两个兄弟组件共享总价，连续点击也不会超卖或出现负数。
 
@@ -23,6 +19,8 @@
 ## 用可以复用的验收用例定义组件边界
 
 <a id="learn-f0301"></a><a id="learn-f0302"></a>
+
+**先读懂这一步**　[前端框架与库](../../learn/ui-frameworks.md)　·　[React](../../learn/react.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端框架与库 / React</summary>
@@ -149,4 +147,4 @@ React 中给练习册增加一个「加两本」按钮。一次点击连续调�
 
 ---
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-vue/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-vue/README.md)

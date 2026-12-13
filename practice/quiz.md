@@ -1,6 +1,6 @@
 # 前端框架、状态与多语言 · 自测
 
-[回到专题首页](../README.md)　·　[按词找练习](index.md)
+[从头学](../learn/README.md)　·　[基础语法](../learn/basics/README.md)　·　[回到专题首页](../README.md)　·　[按词找练习](index.md)
 
 先回答，再展开核对。能解释原理后，回到对应小节，改动一个输入或条件，预测并检查结果。
 
@@ -15,7 +15,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[前端框架与库（UI Frameworks & Libraries）](01-react/README.md#learn-f0301)**　组件把界面拆成可组合的单元。库可聚焦视图更新，框架还可能为依赖注入、表单与路由等问题提供统一约定。
+**[前端框架与库（UI Frameworks & Libraries）](../learn/ui-frameworks.md)**　组件把界面拆成可组合的单元。库可聚焦视图更新，框架还可能为依赖注入、表单与路由等问题提供统一约定。
 
 一个商品卡片组件接收价格和名称，点击时向父组件报告商品编号。列表页面复用它来显示多条记录。
 
@@ -30,7 +30,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[React](01-react/README.md#learn-f0302)**　React 用组件根据输入和状态计算界面。状态更新可以触发重新渲染，提交阶段才把必要的差异反映到 DOM。
+**[React](../learn/react.md)**　React 用组件根据输入和状态计算界面。状态更新可以触发重新渲染，提交阶段才把必要的差异反映到 DOM。
 
 购物车数量增加后，父组件和子组件可能重新执行，但如果标题内容未变，原来的标题节点可继续复用。
 
@@ -49,7 +49,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[Vue.js（Vue）](02-vue/README.md#learn-f0303)**　Vue 用响应式数据配合模板描述视图。组件渲染时会追踪读取的响应式值，值变化后框架安排更新相关视图。
+**[Vue.js（Vue）](../learn/vue.md)**　Vue 用响应式数据配合模板描述视图。组件渲染时会追踪读取的响应式值，值变化后框架安排更新相关视图。
 
 在脚本里定义 `const count = ref(1)`，执行 `count.value++`，直接在模板中使用的顶层 `count` 会显示 2。
 
@@ -68,7 +68,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[Angular](03-angular/README.md#learn-f0304)**　Angular 将界面组织为组件。信号用函数调用读取当前值，`computed` 会追踪计算过程中实际读取的信号，按需计算派生值。
+**[Angular](../learn/angular.md)**　Angular 将界面组织为组件。信号用函数调用读取当前值，`computed` 会追踪计算过程中实际读取的信号，按需计算派生值。
 
 设 `qty = signal(2)`，用 `computed(() => qty() * 15)` 计算总价。执行 `qty.set(3)` 后再读取总价会得到 45。
 
@@ -87,7 +87,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[状态管理（State Management）](04-state/README.md#learn-f0305)**　状态管理决定谁持有原始数据、谁可以修改、变化后如何通知使用者。共享数据可上移到最近的公共父组件。
+**[状态管理（State Management）](../learn/state-management.md)**　状态管理决定谁持有原始数据、谁可以修改、变化后如何通知使用者。共享数据可上移到最近的公共父组件。
 
 列表和角标都读取同一份购物车明细，件数由明细求和。删除商品时只改明细，两处显示随之变化。
 
@@ -102,7 +102,7 @@
 <details>
 <summary>展开核对</summary>
 
-**[Redux](04-state/README.md#learn-f0306)**　Redux 用 action 描述发生的事件，store 把旧状态和 action 交给 reducer 算出新状态，视图通过选择器读取数据。
+**[Redux](../learn/redux.md)**　Redux 用 action 描述发生的事件，store 把旧状态和 action 交给 reducer 算出新状态，视图通过选择器读取数据。
 
 点击加入购物车后派发包含商品编号的事件，reducer 更新数量，角标选择器再从商品明细求和。
 
@@ -117,7 +117,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[MobX](04-state/README.md#learn-f0307)**　MobX 让数据可观察，在受追踪的函数同步执行时记录实际读取的属性。属性发生变化后，相应计算或观察者会重新运行。
+**[MobX](../learn/mobx.md)**　MobX 让数据可观察，在受追踪的函数同步执行时记录实际读取的属性。属性发生变化后，相应计算或观察者会重新运行。
 
 在 `autorun` 内部读取 `cart.total` 会建立关联。如果在外面先复制成一个数字，内部只读该数字，就没有这个关联。
 
@@ -132,7 +132,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[Vuex](04-state/README.md#learn-f0308)**　Vuex 为 Vue 应用集中管理共享状态，用 getter 提取派生值，通过提交 mutation 改变状态，action 可以组织异步流程。
+**[Vuex](../learn/vuex.md)**　Vuex 为 Vue 应用集中管理共享状态，用 getter 提取派生值，通过提交 mutation 改变状态，action 可以组织异步流程。
 
 用 action 请求库存，成功后提交同步 mutation 写入结果，多个页面就能读到一致的可售数量。
 
@@ -147,7 +147,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[Zustand](04-state/README.md#learn-f0309)**　Zustand 用 store 保存数据和更新方法。React 组件通过选择器订阅需要的状态片段，更新时按所选结果的变化决定是否重新渲染。
+**[Zustand](../learn/zustand.md)**　Zustand 用 store 保存数据和更新方法。React 组件通过选择器订阅需要的状态片段，更新时按所选结果的变化决定是否重新渲染。
 
 角标只选取 `state.count`，修改商店里的主题色时，选中的数量没变，就不会因此触发角标更新。
 
@@ -166,7 +166,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[前端国际化（i18n）](05-locales/README.md#learn-f0310)**　国际化把界面语言、地区习惯和业务数据分开。除了翻译文本，日期、货币、数字分组及复数形式也要根据区域处理。
+**[前端国际化（i18n）](../learn/internationalization.md)**　国际化把界面语言、地区习惯和业务数据分开。除了翻译文本，日期、货币、数字分组及复数形式也要根据区域处理。
 
 同一个数值 `1234.5` 经 `Intl.NumberFormat` 格式化，在美国英语中可显示为 `1,234.5`，在德语中为 `1.234,5`。
 
@@ -181,7 +181,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[i18next](05-locales/README.md#learn-f0311)**　i18next 用翻译键查找语言资源，并依据语言规则选择复数分支。传入的数量参数需要命名为 `count`。
+**[i18next](../learn/i18next.md)**　i18next 用翻译键查找语言资源，并依据语言规则选择复数分支。传入的数量参数需要命名为 `count`。
 
 在英语资源中准备 `item_one` 和 `item_other`。调用 `t('item', { count: 2 })` 时会选中后者。
 
@@ -196,7 +196,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[react-intl（React Intl）](05-locales/README.md#learn-f0312)**　React Intl 属于 FormatJS，借助 `IntlProvider` 传递语言环境和消息表，组件再根据消息标识和变量格式化内容。
+**[react-intl（React Intl）](../learn/react-intl.md)**　React Intl 属于 FormatJS，借助 `IntlProvider` 传递语言环境和消息表，组件再根据消息标识和变量格式化内容。
 
 用 `FormattedMessage` 显示包含商品名和数量的整句提示，用 `FormattedNumber` 按选定币种显示金额。
 
@@ -215,7 +215,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[前端组件库（UI Component Library）](06-components/README.md#learn-f0411)**　组件库将视觉规则与行为封装成有输入、事件和组合方式的组件。选型时要核对技术框架、交互需求、可访问性和主题能力。
+**[前端组件库（UI Component Library）](../learn/ui-components.md)**　组件库将视觉规则与行为封装成有输入、事件和组合方式的组件。选型时要核对技术框架、交互需求、可访问性和主题能力。
 
 试做一个含必填校验、禁用、键盘操作和提交失败提示的表单，比单看组件截图更能检验适配程度。
 
@@ -230,7 +230,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[Ant Design（antd）](06-components/README.md#learn-f0412)**　Ant Design 的 React 表单组件用字段名连接控件和表单状态，并通过规则描述字段校验。表单实例可用于读取或更新字段。
+**[Ant Design（antd）](../learn/ant-design.md)**　Ant Design 的 React 表单组件用字段名连接控件和表单状态，并通过规则描述字段校验。表单实例可用于读取或更新字段。
 
 给 `Form.Item` 指定 `name="email"` 和必填规则，提交空值时可在字段附近显示提示。
 
@@ -245,7 +245,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[Material-UI（现称 Material UI，MUI）](06-components/README.md#learn-f0413)**　Material UI 是面向 React 的组件库。通过 `createTheme` 配置调色板、字体和组件默认规则，再由 `ThemeProvider` 向子树提供主题。
+**[Material-UI（现称 Material UI，MUI）](../learn/mui.md)**　Material UI 是面向 React 的组件库。通过 `createTheme` 配置调色板、字体和组件默认规则，再由 `ThemeProvider` 向子树提供主题。
 
 给管理区配置不同的主色，使用主题主色的按钮会随之变化，页面其他区域仍可使用另一套主题。
 
@@ -264,7 +264,7 @@ reducer 应保持纯粹。请求服务器或读写外部存储等副作用应放
 <details>
 <summary>展开核对</summary>
 
-**[Element UI](07-element/README.md#learn-f0414)**　Element UI 是面向 Vue 2 的组件库，常用于已有管理后台。使用 Vue 3 时可评估同一生态中的 Element Plus。
+**[Element UI](../learn/element-ui.md)**　Element UI 是面向 Vue 2 的组件库，常用于已有管理后台。使用 Vue 3 时可评估同一生态中的 Element Plus。
 
 维护历史表格页面，先核对 `vue` 与 `element-ui` 的依赖版本，再按对应文档检查列定义、插槽和分页事件。
 

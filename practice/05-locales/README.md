@@ -1,6 +1,6 @@
 # 05　切换语言时保留数量与币种
 
-[← 上一章](../04-state/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-components/README.md)
+[← 上一章](../04-state/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-components/README.md)
 
 **验收目标**　能为两种语言组织资源、处理复数和金额，让显示规则变化而订单数值保持稳定。
 
@@ -18,6 +18,8 @@
 ## 先分离数值、币种、语言和地区
 
 <a id="learn-f0310"></a>
+
+**先读懂这一步**　[前端国际化](../../learn/internationalization.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端国际化</summary>
@@ -75,6 +77,8 @@ init();
 
 <a id="learn-f0311"></a>
 
+**先读懂这一步**　[i18next](../../learn/i18next.md)
+
 <details>
 <summary>先修回顾与原始资料 · i18next</summary>
 
@@ -89,6 +93,8 @@ await init 后资源才可以使用。`getFixedT(lang)` 创建绑定到当前语
 ## React Intl 使用 ICU 句子
 
 <a id="learn-f0312"></a>
+
+**先读懂这一步**　[react-intl](../../learn/react-intl.md)
 
 <details>
 <summary>先修回顾与原始资料 · react-intl</summary>
@@ -165,4 +171,4 @@ IntlProvider 让子组件共享 locale 和 messages。FormattedMessage 根据标
 
 ---
 
-[← 上一章](../04-state/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-components/README.md)
+[← 上一章](../04-state/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-components/README.md)

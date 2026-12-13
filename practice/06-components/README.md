@@ -1,6 +1,6 @@
 # 06　用两套组件库实现同一个防重复提交按钮
 
-[← 上一章](../05-locales/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-element/README.md)
+[← 上一章](../05-locales/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-element/README.md)
 
 **验收目标**　通过统一状态驱动不同的组件 API，配置主题，检查键盘、禁用态与等待反馈。
 
@@ -16,6 +16,8 @@
 </details>
 
 <a id="learn-f0411"></a>
+
+**先读懂这一步**　[前端组件库](../../learn/ui-components.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端组件库</summary>
@@ -67,6 +69,8 @@ createRoot(document.querySelector('#app')).render(<App/>);
 
 <a id="learn-f0412"></a>
 
+**先读懂这一步**　[Ant Design](../../learn/ant-design.md)
+
 <details>
 <summary>先修回顾与原始资料 · Ant Design</summary>
 
@@ -81,6 +85,8 @@ createRoot(document.querySelector('#app')).render(<App/>);
 ## Material UI 的组件变体
 
 <a id="learn-f0413"></a>
+
+**先读懂这一步**　[Material-UI](../../learn/mui.md)
 
 <details>
 <summary>先修回顾与原始资料 · Material-UI</summary>
@@ -157,4 +163,4 @@ Material-UI 现称 Material UI，本章对应 @mui/material。createTheme 设置
 
 ---
 
-[← 上一章](../05-locales/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-element/README.md)
+[← 上一章](../05-locales/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-element/README.md)

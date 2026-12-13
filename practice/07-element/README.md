@@ -1,6 +1,6 @@
 # 07　在 Vue 2 旧项目中维护 Element UI
 
-[← 上一章](../06-components/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)
+[← 上一章](../06-components/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)
 
 **验收目标**　定位 Element UI 的加载顺序和双向绑定，修复异步提交读到新数量的问题。
 
@@ -15,6 +15,8 @@
 </details>
 
 <a id="learn-f0414"></a>
+
+**先读懂这一步**　[Element UI](../../learn/element-ui.md)
 
 <details>
 <summary>先修回顾与原始资料 · Element UI</summary>
@@ -95,4 +97,4 @@ new Vue({
 
 ---
 
-[← 上一章](../06-components/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)
+[← 上一章](../06-components/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)

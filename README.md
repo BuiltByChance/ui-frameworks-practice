@@ -1,8 +1,8 @@
 # 前端框架、状态与多语言实战笔记
 
-从未写过代码，先走 [这 8 节基础课](learn/basics/README.md)。从保存文件、打开终端，到看懂变量、函数、数组、HTML、npm 和 JSX。
+从一张 30 元的票开始。先让普通按钮能计数，再看各框架如何保存这份数量并更新合计。
 
-第一次接触 React，从 [这篇入门讲解](learn/react.md) 开始。React 怎样把一次点击变成下一张画面？先用普通变量复现问题，再一步步写出可操作的订票页。
+**第一次学**　[从保存文件、运行命令开始](learn/basics/README.md)　·　[第 1 篇　前端框架与库究竟替我们做了哪些事](learn/ui-frameworks.md)　·　[全部 16 篇讲解](learn/README.md)
 
 给图书购物车定下同一份验收条件。上限不能突破、金额不能滞后、重置必须还原、切换语言不能改变数据。先选一门框架完整实现，再对照另外两个版本，最后抽出共享状态并接入组件库。
 
@@ -11,6 +11,38 @@
 [下载源码与笔记 ZIP](https://github.com/BuiltByChance/ui-frameworks-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/ui-frameworks-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
 **7 章 · 16 个条目 · 16 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
+
+## 按技术从头看
+
+先看讲解中的例子，合上答案自己改一个条件，再到配套实作对照源码。
+
+**01　用 React 写出可重置、有库存上限的购物车**
+
+[前端框架与库](learn/ui-frameworks.md)　·　[React](learn/react.md)
+
+**02　用 Vue 3 单文件组件维护同一份清单**
+
+[Vue.js](learn/vue.md)
+
+**03　用 Angular 的信号与模板控制流重建购物车**
+
+[Angular](learn/angular.md)
+
+**04　同一个订阅测试，四种状态管理方案**
+
+[状态管理](learn/state-management.md)　·　[Redux](learn/redux.md)　·　[MobX](learn/mobx.md)　·　[Vuex](learn/vuex.md)　·　[Zustand](learn/zustand.md)
+
+**05　切换语言时保留数量与币种**
+
+[前端国际化](learn/internationalization.md)　·　[i18next](learn/i18next.md)　·　[react-intl](learn/react-intl.md)
+
+**06　用两套组件库实现同一个防重复提交按钮**
+
+[前端组件库](learn/ui-components.md)　·　[Ant Design](learn/ant-design.md)　·　[Material-UI](learn/mui.md)
+
+**07　在 Vue 2 旧项目中维护 Element UI**
+
+[Element UI](learn/element-ui.md)
 
 ## 第一次动手
 

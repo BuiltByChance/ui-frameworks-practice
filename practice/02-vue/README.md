@@ -1,6 +1,6 @@
 # 02　用 Vue 3 单文件组件维护同一份清单
 
-[← 上一章](../01-react/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-angular/README.md)
+[← 上一章](../01-react/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-angular/README.md)
 
 **验收目标**　能从 createApp 装配父子组件，用 props、emit、ref 和 computed 建立单向的交互路径。
 
@@ -20,6 +20,8 @@
 </details>
 
 <a id="learn-f0303"></a>
+
+**先读懂这一步**　[Vue.js](../../learn/vue.md)
 
 <details>
 <summary>先修回顾与原始资料 · Vue.js</summary>
@@ -129,4 +131,4 @@ Vue 子组件增加一个清空本行的按钮。它不应直接给传入的 ite
 
 ---
 
-[← 上一章](../01-react/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-angular/README.md)
+[← 上一章](../01-react/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-angular/README.md)

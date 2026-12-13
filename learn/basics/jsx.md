@@ -1,6 +1,6 @@
 # JSX 读法，为什么同一行里会出现三种花括号
 
-[← 上一篇](modules.md)　·　[基础目录](README.md)　·　[做一张 React 订票页](../react.md)
+[← 上一篇](network.md)　·　[基础目录](README.md)　·　[下一篇 →](types.md)
 
 在 React 的示例里，你可能还没看到界面就被一行代码拦住。先暂时不用装框架，读懂下面三行纯 JavaScript。可以在空白练习页的控制台逐段执行。
 
@@ -82,4 +82,4 @@ setCount(count + 1);
 
 ---
 
-[← 上一篇](modules.md)　·　[基础目录](README.md)　·　[做一张 React 订票页](../react.md)
+[← 上一篇](network.md)　·　[基础目录](README.md)　·　[下一篇 →](types.md)

@@ -1,6 +1,6 @@
 # 打开一个 JavaScript 工程，先读 package.json 和 import
 
-[← 上一篇](page.md)　·　[基础目录](README.md)　·　[下一篇 →](jsx.md)
+[← 上一篇](page.md)　·　[基础目录](README.md)　·　[下一篇 →](async.md)
 
 下载一个项目后往往有几十个文件。先找到启动它的命令，再找到首先执行的文件。用一份只有两个文件的小工程，亲眼看见一个文件怎样使用另一个文件里的函数。
 
@@ -87,4 +87,4 @@ export function discounted(total) {
 
 ---
 
-[← 上一篇](page.md)　·　[基础目录](README.md)　·　[下一篇 →](jsx.md)
+[← 上一篇](page.md)　·　[基础目录](README.md)　·　[下一篇 →](async.md)

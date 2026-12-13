@@ -1,8 +1,8 @@
 # React 怎样把一次点击变成下一张画面
 
-[专题首页](../README.md)　·　[配套实作](../practice/01-react/README.md)　·　[独立练习](../practice/01-react/README.md#try-f0302)
+[专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-react/README.md)　·　[独立练习](../practice/01-react/README.md#try-f0302)
 
-**第一次碰到这些代码**　[从保存第一个网页开始](basics/README.md)　·　[读懂箭头和回调](basics/functions.md)　·　[读懂数组和花括号](basics/js-data.md)　·　[先试 npm 和 import](basics/modules.md)　·　[专门拆开 JSX](basics/jsx.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[JSX 花括号、组件属性和点击函数](basics/jsx.md)
 
 **需要时回看**　[HTML](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/html.md)　·　[JavaScript](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/javascript.md)　·　[DOM](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/dom.md)
 
@@ -262,3 +262,5 @@ createRoot(document.querySelector('#app')).render(<Order />);
 **继续动手**　[用 React 写出可重置、有库存上限的购物车](../practice/01-react/README.md)　·　[独立完成一道变式](../practice/01-react/README.md#try-f0302)
 
 **原始资料**　[react.dev](https://react.dev/learn/render-and-commit)
+
+[← 前端框架与库](ui-frameworks.md)　·　[专题目录](README.md)　·　[Vue.js →](vue.md)

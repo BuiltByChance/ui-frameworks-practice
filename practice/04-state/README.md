@@ -1,6 +1,6 @@
 # 04　同一个订阅测试，四种状态管理方案
 
-[← 上一章](../03-angular/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-locales/README.md)
+[← 上一章](../03-angular/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-locales/README.md)
 
 **验收目标**　在不依赖 UI 的情况下创建状态、更新数量、计算派生值、订阅变化并释放监听。
 
@@ -22,6 +22,8 @@
 ## 从一个会失败的断言开始
 
 <a id="learn-f0305"></a>
+
+**先读懂这一步**　[状态管理](../../learn/state-management.md)
 
 <details>
 <summary>先修回顾与原始资料 · 状态管理</summary>
@@ -63,6 +65,8 @@ export const clamp=n=>Math.max(0,Math.min(2,n));
 
 <a id="learn-f0306"></a>
 
+**先读懂这一步**　[Redux](../../learn/redux.md)
+
 <details>
 <summary>先修回顾与原始资料 · Redux</summary>
 
@@ -94,6 +98,8 @@ createSlice 同时定义初始数据、reducer 与动作创建器。`cart.action
 ## MobX 跟踪读取过的值
 
 <a id="learn-f0307"></a>
+
+**先读懂这一步**　[MobX](../../learn/mobx.md)
 
 <details>
 <summary>先修回顾与原始资料 · MobX</summary>
@@ -127,6 +133,8 @@ makeAutoObservable 把字段、方法和 getter 分别纳入可观察状态、�
 
 <a id="learn-f0308"></a>
 
+**先读懂这一步**　[Vuex](../../learn/vuex.md)
+
 <details>
 <summary>先修回顾与原始资料 · Vuex</summary>
 
@@ -159,6 +167,8 @@ verify('Vuex',()=>store.state.count,n=>store.commit('adjust',n),
 ## Zustand 控制订阅范围
 
 <a id="learn-f0309"></a>
+
+**先读懂这一步**　[Zustand](../../learn/zustand.md)
 
 <details>
 <summary>先修回顾与原始资料 · Zustand</summary>
@@ -280,4 +290,4 @@ verify('Zustand',()=>store.getState().count,
 
 ---
 
-[← 上一章](../03-angular/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-locales/README.md)
+[← 上一章](../03-angular/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-locales/README.md)

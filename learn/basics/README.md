@@ -1,6 +1,6 @@
 # 从零开始读代码
 
-[专题首页](../../README.md)　·　[做一张 React 订票页](../react.md)
+[专题首页](../../README.md)　·　[去本专题的逐篇讲解](../README.md)
 
 如果这是第一次接触程序，可以从第一篇开始。手边备一张纸，写下每一步之后变量的值。已经会打开文件和运行命令，可以直接选卡住的符号或写法。
 
@@ -13,8 +13,11 @@
 | 5 | [从一个值到一组书，读懂对象、数组、循环与解构](js-data.md) | 对象、数组、循环、解构、map 与展开 |
 | 6 | [HTML、CSS、JavaScript 在同一页里分别写在哪里](page.md) | 标签、样式、DOM 和点击事件 |
 | 7 | [打开一个 JavaScript 工程，先读 package.json 和 import](modules.md) | Node.js、npm、模块和 import |
-| 8 | [JSX 读法，为什么同一行里会出现三种花括号](jsx.md) | JSX 花括号、组件属性和点击函数 |
+| 8 | [Promise、then 和 await，弄清哪一句现在执行](async.md) | Promise、then、await 和错误处理 |
+| 9 | [没学过网络也能看懂一次请求](network.md) | 从本机地址到 HTTP 请求与 JSON 响应 |
+| 10 | [JSX 读法，为什么同一行里会出现三种花括号](jsx.md) | JSX 花括号、组件属性和点击函数 |
+| 11 | [TypeScript 第一眼，冒号、问号、竖线与尖括号怎样读](types.md) | TypeScript 类型、联合、泛型与可选值 |
 
 ---
 
-[做一张 React 订票页](../react.md)
+[去本专题的逐篇讲解](../README.md)
